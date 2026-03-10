@@ -1,0 +1,17 @@
+{
+  "name": "rh-enterprise-customer",
+  "version": "1.0.0",
+  "description": "RH 企业客户管理系统",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js",
+    "start:3080": "set PORT=3080 && node serve.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0",
+    "xlsx": "^0.18.5"
+  }
+}

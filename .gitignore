@@ -1,12 +1,6 @@
-# OS
-.DS_Store
-Thumbs.db
-
-# Editor
-.vscode/
-*.swp
-*.swo
-
-# Logs
-*.log
-npm-debug.log*
+node_modules/
+.env
+data/
+*.db
+check-*.js
+runninghub-project/

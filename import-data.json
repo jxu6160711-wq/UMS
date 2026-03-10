@@ -1,0 +1,1106 @@
+[
+  {
+    "name": "liyan",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "巨日禄",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "厦门次元奇点（诸云科技）",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "-",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "HYP设计",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "工作日，上午11-12点、下午2-5点、晚上8点以后",
+    "businessScenario": "无",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "九州短剧",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周一至周六",
+    "businessScenario": "动态漫制作",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "杭州允立科技",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "深圳环球电子商务有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "主要是周中，朝10晚11",
+    "businessScenario": "跨境电商素材制作",
+    "serviceRegion": "美国，澳洲，英国，加拿大等欧美国家"
+  },
+  {
+    "name": "成都美晨互动科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "前期暂定晚上7:00-11点，与线上直播和教学相关，时段暂无法准确预估",
+    "businessScenario": "自研comfyui工作流，辅助中国画绘画创作者（学生、画师）进行中国画创作",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "北京以拉谷科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无",
+    "businessScenario": "做动漫短剧（使用wan系列图生视频、nanobananapro2改图、其他模型生图、TTS台词音频生成）",
+    "serviceRegion": "美国/新加坡/国内"
+  },
+  {
+    "name": "合肥南溟有鱼信息技术有限责任公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无",
+    "businessScenario": "SORA2 文生视频、工作流",
+    "serviceRegion": "中国大陆"
+  },
+  {
+    "name": "合肥智源律动智能科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "高峰：周中；低峰：周末；时段：日常八小时工作时间内",
+    "businessScenario": "Comfyui调用、banana调用、sora调用",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "CloudGold Limited",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "高峰在晚上和周末",
+    "businessScenario": "无",
+    "serviceRegion": "海外华人（新加坡/馬來西亞/越南/泰國/澳洲/日本/韓國…等）"
+  },
+  {
+    "name": "成都壹玻共设科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无明确高峰/低谷时段，高频使用未统计",
+    "businessScenario": "装饰玻璃材料行业的落地前端应用",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "LAVIE INNOVATIONS PTE LTD",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无",
+    "businessScenario": "无",
+    "serviceRegion": "欧美日韩"
+  },
+  {
+    "name": "MoroseYu（个人）",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "每天夜间执行",
+    "businessScenario": "suno做一些歌曲，zimage做一些图",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "南掌柜",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "北京德锐思创科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "峰值在一周中都会出现，不定时",
+    "businessScenario": "图片分辨率增强工作流、图生视频工作流",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "北京市一二三视野影视文化传播有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周中",
+    "businessScenario": "内部测试生图",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "BJM设计",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周一至周五",
+    "businessScenario": "酷家乐（群和科技）效果图洗图",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "北京聚为达科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无",
+    "businessScenario": "AI批量制作短剧的工具，服务各大影视公司和培训机构",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "北京智谱华章科技股份有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "成都市浮光掠影软件股份有限责任公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "飞书深诺",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "最高峰在周中",
+    "businessScenario": "海外广告素材制作",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "广西琢智科技有限责任公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无",
+    "businessScenario": "图片类、视频类AI生成",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "广州虎牙科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "高峰期在工作日",
+    "businessScenario": "公司内部美术设计使用",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "北京阅云信息技术有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "爱创作（珠海）人工智能科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "北京灵镜云媒科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无",
+    "businessScenario": "灵镜AI app部分功能",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "创想跃动人工智能科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "杭州米你教育科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "创意人群设计辅助工具",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "西安海鸥先生影视文化传播有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "最高并发时段：晚上12点左右；下午基本产出每小时5条左右，效果差异化明显",
+    "businessScenario": "AI视频剧集、漫剧、真人剧（有整合工作流做app或网页端打算）",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "杭州掌读科技",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "-",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "品出（沈阳）科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "高峰：早上10点到12点、下午2点-5点",
+    "businessScenario": "给400多家泳装企业提供AI换脸、换背景等功能",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "嘉兴市叻仔科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周一——周五的上午9点-11点半、下午1点-5点",
+    "businessScenario": "为用户提供定制化应用（服装品类，试穿与换装、换背景等，后续会做视频方面）",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "照型师",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "广州湛蓝人工智能科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "主要集中在周中，下午2点到晚上8点",
+    "businessScenario": "面料和服装行业的AI需求",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "河北博智星河信息科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "等上线后才有数据",
+    "businessScenario": "线上供C端使用的网站型工具",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "湖北盛天网络技术股份有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无",
+    "businessScenario": "AI视频/图片方向（业务还在预研）",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "湖北微一家网络科技有限公司（熊猫短剧）",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无",
+    "businessScenario": "Ai短视频带货（女装、童装、动作模仿）",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "浙江省湖州市群慧科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "暂无",
+    "businessScenario": "服装类绘图和视频等",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "江西乐麦文化传媒有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "上午9-12点、下午1.30-18点",
+    "businessScenario": "漫剧转视频、生图",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "江西亚迪项目管理有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "最高峰在晚上下班之后（一键挂机）",
+    "businessScenario": "为ai漫剧工作室使用",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "万兴科技",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "海外"
+  },
+  {
+    "name": "宁波新跃日用品有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "工作日使用为主",
+    "businessScenario": "跨境电商作图",
+    "serviceRegion": "中国国内"
+  },
+  {
+    "name": "林檎（北京）科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "工作日（周一-周五）使用较多",
+    "businessScenario": "企业客户根据业务场景的个性化comfyUI工作流定制和Lora训练",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "Twincat",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "日照市炫彩智星文化传媒有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "高峰：周一到周五上班时间；低谷：周末",
+    "businessScenario": "公司自己使用的AI漫剧系统",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "厦门风铃鸟",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "全天候",
+    "businessScenario": "公司内部视频相关业务",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "魔包互娱",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "石家庄财道信息技术咨询服务有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "大概率出现在傍晚-晚上这种时间",
+    "businessScenario": "文生图、图生图、在线修图等",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "四川国际标榜职业学院",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "并发在周中，时间段按教学需求和生产需求来定",
+    "businessScenario": "AI短剧制作",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "优时映画",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "网龙网络有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "生产周期会比较大，可以把高峰放置在晚上或者半夜",
+    "businessScenario": "教育业务",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "上海井英科技",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "以具体业务计划为主",
+    "businessScenario": "生成ai短剧",
+    "serviceRegion": "国内"
+  },
+  {
+    "name": "莆田任云贸易有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "批量抽卡功能，基础抠图服务",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "新美虹星（杭州）科技信息有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "AI漫剧",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "成都子斐",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "qq用户andy",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "广州市品邦服饰有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无高峰",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "稿定设计",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "i.Llama Valley",
+    "businessLaunchTime": "2026-03-01 18:07:00+08",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "AI视频生成",
+    "serviceRegion": "北美"
+  },
+  {
+    "name": "汕头市粤楷装饰设计工程有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周中，上班时段",
+    "businessScenario": "生图、生视频、训练lora、调用banana、sora等",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "西安盼趣科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周中，下午15:00-18:00",
+    "businessScenario": "ai真人短剧与ai动态漫",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "巽义大陆(广州)信息科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无明确高峰/低谷时段（后续推广后看实际数据）",
+    "businessScenario": "声音克隆、数字人生成视频",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "扬顺科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "最高峰：周一到周五，上午9点到下午6点",
+    "businessScenario": "服装AI内容生成（去水印、视频放大、人物动作模仿等功能，通过RH API调用工作流实现）",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "云南扶摇上动漫科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "高峰时段：上班时间，早9点至下午五点半",
+    "businessScenario": "香蕉2、Sora2（无明确具体业务场景描述）",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "长沙皓源启乘网络科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "无",
+    "businessScenario": "用sora2高清功能，接入到网站供用户使用",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "长沙元引擎科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "出现时间还没有统计",
+    "businessScenario": "AI设计网站",
+    "serviceRegion": "中国（后续会拓展到海外）"
+  },
+  {
+    "name": "上海蓝朕文化传播有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "APP未正式上线，无法估算",
+    "businessScenario": "手机APP+电脑端网页形式的AI短剧复制制作平台，用到COMFY UI自动视频生成工作流（文生视频，香蕉2+SORA2模型工作流）",
+    "serviceRegion": "无"
+  },
+  {
+    "name": "云南晶晴动漫文化传播有限责任公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "高峰：每周工作日早上9:00-晚上8:00左右；无明确低谷时段",
+    "businessScenario": "AI漫剧",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "天桥区麦田觅知文化传媒",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周末周中",
+    "businessScenario": "设计服务",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "情绪纹理",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "杭州祖玛科技",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "深圳终极幻境",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "广州市网红传媒有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "广州医视信息科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "交个朋友",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "韶音科技",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "广州星睿信息科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "北京浪雪深潜科技有限公司（智绘秀番）",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "AIGC灵辰工作室",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周一至周六",
+    "businessScenario": "",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "深圳市终极幻境网络有限公司、自然选择（深圳）智能有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "低峰：周日；高峰：工作日15:00–19:00",
+    "businessScenario": "国内运营的二次元游戏、在研国内二次元游戏、国内测试的APP、海外测试游戏、在研海外APP",
+    "serviceRegion": "无明确（含国内和海外业务）"
+  },
+  {
+    "name": "武汉云景文化",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "白天",
+    "businessScenario": "",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "合肥方方面面文化传媒有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "北京飞鹰互动科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周一到周六，高峰在下午和晚上",
+    "businessScenario": "无",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "千逐漫剧",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "Hogix",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "长沙县星沙呦呦网络技术工作室（个体工商户）",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "福建星网视易信息系统有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "北京迦游网络科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "北京天工艺彩文化传播有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "梵西集团",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "",
+    "serviceRegion": ""
+  },
+  {
+    "name": "中南万象",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "北京江娱长新科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "游戏素材生成",
+    "serviceRegion": "海外"
+  },
+  {
+    "name": "云智创新",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "、",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "厦门亿实软件",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "厦门快三科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "周中周末均有，高峰时间段为9-10点和15-16点",
+    "businessScenario": "AI应用、工作流部署和标准模型API（现在准备统一只用RH API）",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "宝子哥",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "灵枢科技",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "爱易软件",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "企业微信用户：鹤之",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "企微用户：酒店摄影师老范",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "微信用户charlie",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "陕西文投",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "18629661692"
+  },
+  {
+    "name": "老李（winter那边联系人）",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "金华众行科技",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "费元华",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "星智图谱",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "蓝色光标",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "广告",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "REV Studio Photography",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "啾啾智创",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "北京点推科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "杭州塔尔西斯",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "AI漫剧",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "北京励启星智能科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "上海果其然智能科技有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "魔导力（重庆）",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "AI短剧",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "蓝海创意云",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "AI短剧、文旅视频",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "广州盛想网络",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "AI",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "北京嘉曼服饰股份有限公司",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "10000",
+    "peakHours": "12:00-18:00",
+    "businessScenario": "电商",
+    "serviceRegion": ""
+  },
+  {
+    "name": "中顺洁柔纸业股份有限公司",
+    "businessLaunchTime": "2个月内",
+    "estimatedMonthlyConsumption": "3000+图，2000+条视频",
+    "peakHours": "06:00-12:00, 12:00-18:00",
+    "businessScenario": "AI电商、AI漫画短视频、AI品牌视频",
+    "serviceRegion": "广州"
+  },
+  {
+    "name": "郑州名匠网络科技有限公司",
+    "businessLaunchTime": "3.2",
+    "estimatedMonthlyConsumption": "10000",
+    "peakHours": "12:00-18:00, 18:00-24:00",
+    "businessScenario": "游戏美术",
+    "serviceRegion": "国内各区域"
+  },
+  {
+    "name": "广州速拓科技有限公司",
+    "businessLaunchTime": "已上线",
+    "estimatedMonthlyConsumption": "10000以上视频和图片",
+    "peakHours": "06:00-12:00, 12:00-18:00",
+    "businessScenario": "AI电商",
+    "serviceRegion": "广州"
+  },
+  {
+    "name": "氪爆",
+    "businessLaunchTime": "年底",
+    "estimatedMonthlyConsumption": "你们平台300人民币（仅图片）视频部分未开始制作",
+    "peakHours": "06:00-12:00, 12:00-18:00",
+    "businessScenario": "游戏制作",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "贵州诺奇斯信息科技发展有限公司",
+    "businessLaunchTime": "26年8月",
+    "estimatedMonthlyConsumption": "10w+",
+    "peakHours": "06:00-12:00, 12:00-18:00",
+    "businessScenario": "AI摄影、电商",
+    "serviceRegion": "全国"
+  },
+  {
+    "name": "迅雷",
+    "businessLaunchTime": "3月",
+    "estimatedMonthlyConsumption": "大几千个",
+    "peakHours": "06:00-12:00, 12:00-18:00, 18:00-24:00",
+    "businessScenario": "AI投放素材",
+    "serviceRegion": "海外"
+  },
+  {
+    "name": "西安灼华映画传媒有限公司",
+    "businessLaunchTime": "甲方上线 我们是承制",
+    "estimatedMonthlyConsumption": "30000张图",
+    "peakHours": "无固定高峰",
+    "businessScenario": "AI漫剧",
+    "serviceRegion": "西安"
+  },
+  {
+    "name": "武汉风行在线技术有限公司",
+    "businessLaunchTime": "2025年9月",
+    "estimatedMonthlyConsumption": "200万张图",
+    "peakHours": "12:00-18:00",
+    "businessScenario": "AI漫剧",
+    "serviceRegion": "互联网、AIGC"
+  },
+  {
+    "name": "北京神鹿传奇影视科技有限公司",
+    "businessLaunchTime": "26年3月",
+    "estimatedMonthlyConsumption": "不确定",
+    "peakHours": "06:00-12:00, 12:00-18:00, 18:00-24:00",
+    "businessScenario": "AI漫剧",
+    "serviceRegion": "全球"
+  },
+  {
+    "name": "深圳市赛维网络科技有限公司",
+    "businessLaunchTime": "正在进行",
+    "estimatedMonthlyConsumption": "20000张图",
+    "peakHours": "06:00-12:00, 12:00-18:00, 18:00-24:00",
+    "businessScenario": "AI跨境电商",
+    "serviceRegion": "北美、欧洲"
+  },
+  {
+    "name": "广州市番禺区本菌梦软件信息部",
+    "businessLaunchTime": "2026.2.27",
+    "estimatedMonthlyConsumption": "22400",
+    "peakHours": "06:00-12:00, 12:00-18:00",
+    "businessScenario": "ai数字人",
+    "serviceRegion": "广东省"
+  },
+  {
+    "name": "凌影空间",
+    "businessLaunchTime": "3月底",
+    "estimatedMonthlyConsumption": "10w",
+    "peakHours": "12:00-18:00, 18:00-24:00",
+    "businessScenario": "AI漫剧",
+    "serviceRegion": "国内"
+  },
+  {
+    "name": "启瞏智行科技有限公司",
+    "businessLaunchTime": "3月10号",
+    "estimatedMonthlyConsumption": "10000",
+    "peakHours": "无固定高峰",
+    "businessScenario": "AI电商、漫剧",
+    "serviceRegion": "线上"
+  },
+  {
+    "name": "双林聚创",
+    "businessLaunchTime": "已上线",
+    "estimatedMonthlyConsumption": "120w",
+    "peakHours": "12:00-18:00, 18:00-24:00",
+    "businessScenario": "ai漫剧",
+    "serviceRegion": "国内"
+  },
+  {
+    "name": "中山市智修设计工作室",
+    "businessLaunchTime": "2026年3月15日",
+    "estimatedMonthlyConsumption": "约500000张图",
+    "peakHours": "06:00-12:00, 12:00-18:00",
+    "businessScenario": "AI电商",
+    "serviceRegion": "全网电商行业、电商设计老板、美工团队"
+  },
+  {
+    "name": "GuDuuOS.INC",
+    "businessLaunchTime": "3月底之前增加数字人需求",
+    "estimatedMonthlyConsumption": "暂时不知道，但是有约1300个TK账号需要使用数字人",
+    "peakHours": "12:00-18:00, 18:00-24:00",
+    "businessScenario": "AI电商",
+    "serviceRegion": "部分中国，美国和日本"
+  },
+  {
+    "name": "上海幻维数码创意科技股份有限公司",
+    "businessLaunchTime": "已上线",
+    "estimatedMonthlyConsumption": "目前一个月大概能出5万张左右的图，8000多的视频，40左右的并发。(这是其中一个部门)",
+    "peakHours": "06:00-12:00, 12:00-18:00, 18:00-24:00",
+    "businessScenario": "CG动画制作",
+    "serviceRegion": "中国"
+  },
+  {
+    "name": "深圳市易智博网络科技有限公司",
+    "businessLaunchTime": "预计3月中下旬",
+    "estimatedMonthlyConsumption": "上线初期预估最少30000张图片+300段视频，后期预计会达到300000张图片+3000段视频",
+    "peakHours": "06:00-12:00, 12:00-18:00",
+    "businessScenario": "AI设计、AI电商、AI短视频",
+    "serviceRegion": "主要是国内，后续会扩展到海外"
+  },
+  {
+    "name": "火力全开（上海）",
+    "businessLaunchTime": "",
+    "estimatedMonthlyConsumption": "",
+    "peakHours": "",
+    "businessScenario": "ai",
+    "serviceRegion": "中国"
+  }
+]

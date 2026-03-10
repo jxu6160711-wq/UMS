@@ -3,48 +3,269 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>客户管理系统</title>
+  <title>RH 企业客户管理系统</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
 </head>
 <body>
-  <div class="app">
-    <header class="header">
-      <h1>客户管理系统</h1>
-      <p class="subtitle">添加、查看与管理客户信息</p>
-    </header>
-
-    <main class="main">
-      <section class="form-section card">
-        <h2>添加客户</h2>
-        <form id="customer-form" class="customer-form">
-          <div class="form-group">
-            <label for="name">姓名 <span class="required">*</span></label>
-            <input type="text" id="name" name="name" placeholder="请输入客户姓名" required>
-          </div>
-          <div class="form-group">
-            <label for="phone">电话 <span class="required">*</span></label>
-            <input type="tel" id="phone" name="phone" placeholder="请输入联系电话" required>
-          </div>
-          <div class="form-group">
-            <label for="email">邮箱</label>
-            <input type="email" id="email" name="email" placeholder="请输入邮箱地址">
-          </div>
-          <button type="submit" class="btn btn-primary">添加客户</button>
-        </form>
-      </section>
-
-      <section class="list-section card">
-        <h2>客户列表</h2>
-        <div id="customer-list" class="customer-list">
-          <!-- 客户卡片由 JS 动态插入 -->
+  <!-- 登录页 -->
+  <div class="login-mask" id="login-mask">
+    <div class="login-card">
+      <div class="login-logo">RH</div>
+      <h2 class="login-title">企业客户管理系统</h2>
+      <p class="login-subtitle">请登录以继续</p>
+      <form id="login-form" autocomplete="off">
+        <div class="login-field">
+          <label for="login-user">账号</label>
+          <input type="text" id="login-user" placeholder="请输入账号" autofocus>
         </div>
-        <p id="empty-tip" class="empty-tip">暂无客户，请先添加。</p>
-      </section>
-    </main>
+        <div class="login-field">
+          <label for="login-pass">密码</label>
+          <input type="password" id="login-pass" placeholder="请输入密码">
+        </div>
+        <p class="login-error hidden" id="login-error">账号或密码错误</p>
+        <button type="submit" class="btn btn-primary login-btn">登 录</button>
+      </form>
+    </div>
+  </div>
 
-    <footer class="footer">
-      <p>客户管理系统 · 数据保存在本地</p>
-    </footer>
+  <!-- 顶栏 -->
+  <header class="topbar hidden" id="app-topbar">
+    <div class="topbar-brand">RH 企业客户管理系统</div>
+    <nav class="topbar-nav">
+      <a href="#" class="nav-item active" data-page="dashboard">数据看板</a>
+      <a href="#" class="nav-item" data-page="customers">客户管理</a>
+    </nav>
+    <div class="topbar-right">
+      <span class="topbar-user" id="topbar-user"></span>
+      <button type="button" class="btn btn-secondary btn-sm" id="logout-btn">退出</button>
+    </div>
+  </header>
+
+  <div class="app-body hidden" id="app-body">
+    <!-- 数据看板 -->
+    <div class="page active" id="page-dashboard">
+      <div class="dashboard">
+        <h3 class="db-title">数据总览</h3>
+        <div class="db-summary-rows" id="db-summary-rows">
+          <div class="db-row">
+            <div class="db-row-label">昨日</div>
+            <div class="db-row-cards">
+              <div class="db-card"><div class="db-card-icon rc-icon">¥</div><div class="db-card-body"><div class="db-card-label">总充值</div><div class="db-card-value" id="db-v-totalRecharge-yesterday">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon mb-icon">M</div><div class="db-card-body"><div class="db-card-label">会员充值</div><div class="db-card-value" id="db-v-memberRecharge-yesterday">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon rh-icon">R</div><div class="db-card-body"><div class="db-card-label">RH币充值</div><div class="db-card-value" id="db-v-rhCoinRecharge-yesterday">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon wl-icon">W</div><div class="db-card-body"><div class="db-card-label">钱包充值</div><div class="db-card-value" id="db-v-walletRecharge-yesterday">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon cs-icon">C</div><div class="db-card-body"><div class="db-card-label">钱包总消耗</div><div class="db-card-value db-consume" id="db-v-walletConsume-yesterday">—</div></div></div>
+            </div>
+          </div>
+          <div class="db-row">
+            <div class="db-row-label">近7日</div>
+            <div class="db-row-cards">
+              <div class="db-card"><div class="db-card-icon rc-icon">¥</div><div class="db-card-body"><div class="db-card-label">总充值</div><div class="db-card-value" id="db-v-totalRecharge-last7days">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon mb-icon">M</div><div class="db-card-body"><div class="db-card-label">会员充值</div><div class="db-card-value" id="db-v-memberRecharge-last7days">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon rh-icon">R</div><div class="db-card-body"><div class="db-card-label">RH币充值</div><div class="db-card-value" id="db-v-rhCoinRecharge-last7days">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon wl-icon">W</div><div class="db-card-body"><div class="db-card-label">钱包充值</div><div class="db-card-value" id="db-v-walletRecharge-last7days">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon cs-icon">C</div><div class="db-card-body"><div class="db-card-label">钱包总消耗</div><div class="db-card-value db-consume" id="db-v-walletConsume-last7days">—</div></div></div>
+            </div>
+          </div>
+          <div class="db-row">
+            <div class="db-row-label">本月</div>
+            <div class="db-row-cards">
+              <div class="db-card"><div class="db-card-icon rc-icon">¥</div><div class="db-card-body"><div class="db-card-label">总充值</div><div class="db-card-value" id="db-v-totalRecharge-thisMonth">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon mb-icon">M</div><div class="db-card-body"><div class="db-card-label">会员充值</div><div class="db-card-value" id="db-v-memberRecharge-thisMonth">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon rh-icon">R</div><div class="db-card-body"><div class="db-card-label">RH币充值</div><div class="db-card-value" id="db-v-rhCoinRecharge-thisMonth">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon wl-icon">W</div><div class="db-card-body"><div class="db-card-label">钱包充值</div><div class="db-card-value" id="db-v-walletRecharge-thisMonth">—</div></div></div>
+              <div class="db-card"><div class="db-card-icon cs-icon">C</div><div class="db-card-body"><div class="db-card-label">钱包总消耗</div><div class="db-card-value db-consume" id="db-v-walletConsume-thisMonth">—</div></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="card db-tabs-card">
+          <div class="tabs" id="db-tabs">
+            <button class="tab-btn active" data-dbtab="dbtrend">充值消耗趋势（近30天）</button>
+            <button class="tab-btn" data-dbtab="dbranking">客户排行（50）</button>
+            <button class="tab-btn" data-dbtab="dbcomparison">环比对比</button>
+          </div>
+          <div id="dbpanel-dbtrend" class="db-panel active">
+            <div class="chart-wrap" style="height:340px"><canvas id="db-chart-trend"></canvas></div>
+          </div>
+          <div id="dbpanel-dbranking" class="db-panel">
+            <div class="db-toggles">
+              <div class="db-toggle-group"><button class="db-toggle active" data-ranktype="recharge">充值排行</button><button class="db-toggle" data-ranktype="consume">消耗排行</button></div>
+              <div class="db-toggle-group"><button class="db-toggle active" data-rankdays="7">近7日</button><button class="db-toggle" data-rankdays="30">近30日</button></div>
+            </div>
+            <div class="table-wrap"><table class="data-table" id="db-rank-table"><thead><tr><th>排名</th><th>企业名称</th><th>金额</th></tr></thead><tbody></tbody></table></div>
+          </div>
+          <div id="dbpanel-dbcomparison" class="db-panel">
+            <div class="db-toggles">
+              <div class="db-toggle-group"><button class="db-toggle active" data-cmpdays="7">近7日环比</button><button class="db-toggle" data-cmpdays="30">近30日环比</button></div>
+              <div class="db-toggle-group"><button class="db-toggle active" data-cmpsort="recharge">按充值排序</button><button class="db-toggle" data-cmpsort="consume">按消耗排序</button></div>
+            </div>
+            <div class="table-wrap"><table class="data-table" id="db-cmp-table">
+              <thead id="db-cmp-thead"><tr><th>企业名称</th><th>近7日充值</th><th>上个7日充值</th><th>充值差值</th><th>充值增长率</th><th>近7日消耗</th><th>上个7日消耗</th><th>消耗差值</th><th>消耗增长率</th></tr></thead><tbody></tbody>
+            </table></div>
+          </div>
+        </div>
+        <p class="loading-tip hidden" id="db-loading">正在加载数据看板，请稍候…</p>
+      </div>
+    </div>
+
+    <!-- 客户管理 -->
+    <div class="page" id="page-customers">
+      <!-- 左侧：企业列表 -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h3>企业列表</h3>
+          <button type="button" class="btn btn-primary btn-sm" id="add-enterprise-btn">+ 新建</button>
+        </div>
+        <div class="sidebar-search">
+          <input type="text" id="enterprise-search" placeholder="搜索企业名称 / ID…">
+        </div>
+        <div class="sidebar-sort">
+          <label>排序：</label>
+          <select id="enterprise-sort">
+            <option value="recharge-desc">充值从高到低</option>
+            <option value="consume-desc">消耗从高到低</option>
+            <option value="time-desc">导入时间（新→旧）</option>
+          </select>
+        </div>
+        <div id="enterprise-list" class="enterprise-list"></div>
+        <p id="empty-tip" class="empty-tip">暂无企业</p>
+        <div class="sidebar-footer">
+          <button type="button" class="btn btn-secondary btn-sm" id="import-toggle-btn">批量导入</button>
+        </div>
+        <!-- 导入面板 -->
+        <div class="import-panel hidden" id="import-panel">
+          <textarea id="import-text" class="import-textarea" rows="3" placeholder="企业名称, id1, id2&#10;每行一个企业"></textarea>
+          <div class="import-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="import-btn">导入</button>
+            <label class="btn btn-secondary btn-sm">选择文件 <input type="file" id="import-file" accept=".csv,.txt" style="display:none;"></label>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 右侧：企业详情 -->
+      <main class="main-panel">
+        <div class="no-selection" id="no-selection">
+          <p class="muted">请从左侧列表选择一个企业</p>
+        </div>
+        <div class="enterprise-detail hidden" id="enterprise-detail">
+          <!-- 汇总卡片 -->
+          <div class="summary-cards" id="summary-cards">
+            <div class="summary-card">
+              <div class="card-label">总充值</div>
+              <div class="card-value" id="sum-total">—</div>
+              <div class="card-sub" id="sum-types"></div>
+            </div>
+            <div class="summary-card">
+              <div class="card-label">总消耗</div>
+              <div class="card-value" id="sum-consume">—</div>
+            </div>
+            <div class="summary-card">
+              <div class="card-label">钱包余额</div>
+              <div class="card-value" id="sum-balance">—</div>
+            </div>
+          </div>
+
+          <!-- 企业基本信息 -->
+          <section class="info-section card">
+            <div class="info-header">
+              <h3 class="info-toggle" id="info-toggle">企业信息 <span class="toggle-arrow" id="toggle-arrow">▶</span></h3>
+              <button type="button" class="btn btn-secondary btn-sm" id="edit-info-btn">编辑</button>
+            </div>
+            <div class="info-display collapsed" id="info-display"></div>
+            <!-- 编辑表单（默认隐藏） -->
+            <form class="info-form hidden" id="info-form">
+              <input type="hidden" id="edit-id">
+              <div class="form-row">
+                <div class="form-group"><label>企业名称 <span class="required">*</span></label><input type="text" id="edit-name" required></div>
+                <div class="form-group"><label>RH 账号（多个逗号/换行分隔） <span class="required">*</span></label><textarea id="edit-userIds" rows="2"></textarea></div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label>业务场景</label><input type="text" id="edit-businessScenario"></div>
+                <div class="form-group"><label>服务区域</label><input type="text" id="edit-serviceRegion"></div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label>业务上线时间</label><input type="text" id="edit-businessLaunchTime"></div>
+                <div class="form-group">
+                  <label>使用的 AI 服务</label>
+                  <div class="checkbox-group" id="edit-aiServices">
+                    <label class="checkbox-label"><input type="checkbox" name="editAi" value="图像生成/编辑"> 图像生成/编辑</label>
+                    <label class="checkbox-label"><input type="checkbox" name="editAi" value="视频生成/处理"> 视频生成/处理</label>
+                    <label class="checkbox-label"><input type="checkbox" name="editAi" value="音频识别/合成"> 音频识别/合成</label>
+                    <label class="checkbox-label"><input type="checkbox" name="editAi" value="数字人"> 数字人</label>
+                    <label class="checkbox-label"><input type="checkbox" name="editAi" value="其他"> 其他</label>
+                  </div>
+                </div>
+              </div>
+              <div class="form-group"><label>使用什么产品的 AI 服务</label><input type="text" id="edit-productAiServices"></div>
+              <div class="form-row">
+                <div class="form-group"><label>预估月消耗</label><input type="text" id="edit-estimatedMonthlyConsumption"></div>
+                <div class="form-group"><label>高峰时段</label><input type="text" id="edit-peakHours"></div>
+              </div>
+              <div class="form-group"><label>对 RH 的建议</label><textarea id="edit-suggestionsForRh" rows="2"></textarea></div>
+              <div class="form-row">
+                <div class="form-group"><label>联系电话</label><input type="tel" id="edit-phone"></div>
+                <div class="form-group"><label>邮箱</label><input type="email" id="edit-email"></div>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-sm">保存</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="cancel-edit-btn">取消</button>
+                <button type="button" class="btn btn-danger btn-sm" id="delete-enterprise-btn" style="margin-left:auto;">删除企业</button>
+              </div>
+            </form>
+          </section>
+
+          <!-- 数据 Tabs -->
+          <section class="data-tabs-section card">
+            <div class="tabs">
+              <button type="button" class="tab-btn active" data-tab="trend">月度趋势</button>
+              <button type="button" class="tab-btn" data-tab="recharge">充值</button>
+              <button type="button" class="tab-btn" data-tab="consumption">消耗（近90日）</button>
+              <button type="button" class="tab-btn" data-tab="running">运行</button>
+            </div>
+            <div class="tab-panels">
+              <div class="tab-panel active" id="panel-trend">
+                <div class="chart-wrap"><canvas id="chart-trend"></canvas></div>
+                <p class="loading-tip hidden" id="trend-loading">加载中…</p>
+                <p class="empty-data-tip hidden" id="trend-empty">暂无数据</p>
+              </div>
+              <div class="tab-panel" id="panel-recharge">
+                <div class="filter-bar">
+                  <label>筛选用户ID：</label>
+                  <select id="filter-recharge-uid"><option value="">全部</option></select>
+                  <span class="filter-stat" id="stat-recharge"></span>
+                </div>
+                <div class="table-wrap"><table class="data-table" id="table-recharge">
+                  <thead><tr><th>用户ID</th><th>日期</th><th>充值金额</th><th>货币类型</th></tr></thead><tbody></tbody>
+                </table></div>
+                <p class="loading-tip hidden" id="recharge-loading">加载中…</p>
+                <p class="empty-data-tip hidden" id="recharge-empty">暂无数据</p>
+              </div>
+              <div class="tab-panel" id="panel-consumption">
+                <div class="filter-bar">
+                  <label>筛选用户ID：</label>
+                  <select id="filter-consumption-uid"><option value="">全部</option></select>
+                  <span class="filter-stat" id="stat-consumption"></span>
+                </div>
+                <div class="table-wrap"><table class="data-table" id="table-consumption">
+                  <thead><tr><th>用户ID</th><th>日期</th><th>钱包消耗</th><th>钱包余额</th></tr></thead><tbody></tbody>
+                </table></div>
+                <p class="loading-tip hidden" id="consumption-loading">加载中…</p>
+                <p class="empty-data-tip hidden" id="consumption-empty">暂无数据</p>
+              </div>
+              <div class="tab-panel" id="panel-running">
+                <div class="table-wrap"><table class="data-table" id="table-running">
+                  <thead><tr><th>用户ID</th><th>任务类型</th><th>工作流名称</th><th>task_name</th><th>总运行</th><th>成功</th><th>失败</th></tr></thead><tbody></tbody>
+                </table></div>
+                <p class="loading-tip hidden" id="running-loading">加载中…</p>
+                <p class="empty-data-tip hidden" id="running-empty">暂无数据</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
   </div>
 
   <script src="app.js"></script>
