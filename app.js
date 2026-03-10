@@ -851,6 +851,50 @@ document.querySelectorAll('[data-cmpdays]').forEach((btn) => {
   });
 });
 
+/* ========== 调研表自动导入 ========== */
+const SURVEY_IMPORTED_KEY = 'rh-survey-imported';
+async function importSurveys() {
+  try {
+    const res = await fetch(API_HOST + '/api/survey/list');
+    if (!res.ok) return;
+    const surveys = await res.json();
+    if (!Array.isArray(surveys) || !surveys.length) return;
+    const imported = JSON.parse(localStorage.getItem(SURVEY_IMPORTED_KEY) || '[]');
+    const list = getEnterprises();
+    let changed = 0;
+    for (const s of surveys) {
+      if (imported.includes(s.id)) continue;
+      if (!s.userIds || !s.userIds.length) { imported.push(s.id); continue; }
+      const existing = list.find((e) => e.name === s.name);
+      if (existing) {
+        const newIds = s.userIds.filter((uid) => !existing.userIds.includes(uid));
+        if (newIds.length) { existing.userIds.push(...newIds); changed++; }
+        for (const k of ['businessScenario','serviceRegion','businessLaunchTime','aiServicesUsed','productAiServices','estimatedMonthlyConsumption','peakHours','suggestionsForRh']) {
+          if (s[k] && (!existing[k] || (Array.isArray(existing[k]) && !existing[k].length))) existing[k] = s[k];
+        }
+        changed++;
+      } else {
+        list.push({
+          id: genId(), name: s.name, userIds: s.userIds,
+          businessScenario: s.businessScenario || '',
+          serviceRegion: s.serviceRegion || '',
+          businessLaunchTime: s.businessLaunchTime || '',
+          aiServicesUsed: s.aiServicesUsed || [],
+          productAiServices: s.productAiServices || '',
+          estimatedMonthlyConsumption: s.estimatedMonthlyConsumption || '',
+          peakHours: s.peakHours || '',
+          suggestionsForRh: s.suggestionsForRh || '',
+          phone: '', email: ''
+        });
+        changed++;
+      }
+      imported.push(s.id);
+    }
+    localStorage.setItem(SURVEY_IMPORTED_KEY, JSON.stringify(imported));
+    if (changed) { saveEnterprises(list); renderSidebar(); }
+  } catch (e) { /* ignore */ }
+}
+
 /* ========== 初始化 ========== */
 let appInitialized = false;
 function initApp() {
@@ -859,6 +903,7 @@ function initApp() {
   renderSidebar();
   switchPage('customers');
   mergeImportData();
+  importSurveys();
   loadEntSummaries();
 }
 
